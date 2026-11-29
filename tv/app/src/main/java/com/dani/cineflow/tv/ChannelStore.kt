@@ -100,6 +100,7 @@ object ChannelStore {
                             .put("title", name)
                             .put("subtitle", "CineFlow · Canales")
                             .put("clock", false)
+                            .put("live", true)
                         context.startActivity(
                             Intent(context, PlayerActivity::class.java)
                                 .putExtra(PlayerActivity.EXTRA_STREAM, stream.toString())
@@ -122,6 +123,7 @@ object ChannelStore {
             .put("title", name)
             .put("subtitle", "CineFlow · Canales")
             .put("clock", false)
+            .put("live", true)
         context.startActivity(
             Intent(context, PlayerActivity::class.java)
                 .putExtra(PlayerActivity.EXTRA_STREAM, stream.toString())

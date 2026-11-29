@@ -1,5 +1,26 @@
 #EXTM3U
 # CineFlow · IDs de AceStream duplicados eliminados
+# TDT España · señales oficiales en directo
+#EXTINF:-1 group-title="TDT España" tvg-id="La1.TV",La 1 · TDT
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=15619
+#EXTINF:-1 group-title="TDT España" tvg-id="La2.TV",La 2 · TDT
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=15618
+#EXTINF:-1 group-title="TDT España" tvg-id="24Horas.TV",24h · TDT
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=15621
+#EXTINF:-1 group-title="TDT España" tvg-id="TDP.TV",Teledeporte · TDT
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=15601
+#EXTINF:-1 group-title="TDT España" tvg-id="Clan.TV",Clan · TDT
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=15620
+#EXTINF:-1 group-title="TDT España" tvg-id="13.TV",TRECE · TDT
+https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/021/playlist.m3u8
+#EXTINF:-1 group-title="TDT España" tvg-id="ElToroTV.TV",El Toro TV · TDT
+https://streaming-1.eltorotv.com/lb0/eltorotv-streaming-web/index.m3u8
+#EXTINF:-1 group-title="TDT España" tvg-id="BOM.TV",BOM Cine · TDT
+https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
+#EXTINF:-1 group-title="TDT España" tvg-id="Squirrel.TV",Squirrel · TDT
+https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8
+#EXTINF:-1 group-title="TDT España" tvg-id="Squirrel2.TV",Squirrel 2 · TDT
+https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8
 #EXTINF:-1 group-title="La Liga" tvg-id="DAZN LaLiga HD",DAZN LA LIGA 1 29e8 --> NEW ERA
 http://127.0.0.1:6878/ace/getstream?id=19f28f60c908f987b1a03da078e63320d7bf29e8
 #EXTINF:-1 group-title="La Liga" tvg-id="DAZN LaLiga HD",DAZN LA LIGA 1 45d9 --> ELCANO
@@ -1214,47 +1235,47 @@ http://127.0.0.1:6878/ace/getstream?id=d6f0a6377c31f68b1c1c071e0a8f9f105a455867
 http://127.0.0.1:6878/ace/getstream?id=d2374e2375a4275738e0dbed2f47d0114ad1cb64
 #EXTINF:-1 group-title="SPORT TV",Ziggo Sport (ES) 0058 --> SPORT TV
 http://127.0.0.1:6878/ace/getstream?id=fcd7621df513f600652b4813d5d8fd1daed60058
-#EXTINF:-1 group-title="TDT" tvg-id="Comedy Central HD",Comedy Central HD 44ad --> NEW ERA III
+#EXTINF:-1 group-title="TDT España" tvg-id="Comedy Central HD",Comedy Central HD 44ad --> NEW ERA III
 http://127.0.0.1:6878/ace/getstream?id=e1c2c2a74a3688066526e5ff212e13d2101f44ad
-#EXTINF:-1 group-title="TDT",CUATRO 1080p **
+#EXTINF:-1 group-title="TDT España",CUATRO 1080p **
 acestream://cd1da1b7179ffa946872b95161abf3bde48f4a13
-#EXTINF:-1 group-title="TDT" tvg-id="Cuatro HD",CUATRO e1a9 --> ELCANO
+#EXTINF:-1 group-title="TDT España" tvg-id="Cuatro HD",CUATRO e1a9 --> ELCANO
 http://127.0.0.1:6878/ace/getstream?id=9083f6411d8c6f41546d01f8fbeefb812e8ae1a9
-#EXTINF:-1 group-title="TDT" tvg-id="Cuatro HD",CUATRO FHD 4ef0 --> NEW ERA
+#EXTINF:-1 group-title="TDT España" tvg-id="Cuatro HD",CUATRO FHD 4ef0 --> NEW ERA
 http://127.0.0.1:6878/ace/getstream?id=8d66979e705a8b532b9243bbc0862c0f1c734ef0
-#EXTINF:-1 group-title="TDT" tvg-id="Disney Channel",Disney Channel 86cc --> NEW ERA III
+#EXTINF:-1 group-title="TDT España" tvg-id="Disney Channel",Disney Channel 86cc --> NEW ERA III
 http://127.0.0.1:6878/ace/getstream?id=94f87e54d3ad4660c800d2ec46b14ba29e0186cc
-#EXTINF:-1 group-title="TDT" tvg-id="La 1 HD",LA 1 18da --> ELCANO
+#EXTINF:-1 group-title="TDT España" tvg-id="La 1 HD",LA 1 18da --> ELCANO
 http://127.0.0.1:6878/ace/getstream?id=71c0a154022167992d7752e0dd5d348df94618da
-#EXTINF:-1 group-title="TDT" tvg-id="La 1 HD",LA 1 4K 6849 --> ELCANO
+#EXTINF:-1 group-title="TDT España" tvg-id="La 1 HD",LA 1 4K 6849 --> ELCANO
 http://127.0.0.1:6878/ace/getstream?id=2e44af345b1118be0844364b335a617364166849
-#EXTINF:-1 group-title="TDT" tvg-id="La 1 HD",LA 1 4K 73d0 --> NEW ERA
+#EXTINF:-1 group-title="TDT España" tvg-id="La 1 HD",LA 1 4K 73d0 --> NEW ERA
 http://127.0.0.1:6878/ace/getstream?id=6a54f8fb00406c88f68ac3f3aabc7d084f9573d0
-#EXTINF:-1 group-title="TDT" tvg-id="La 1 HD",LA 1 9862 --> ELCANO
+#EXTINF:-1 group-title="TDT España" tvg-id="La 1 HD",LA 1 9862 --> ELCANO
 http://127.0.0.1:6878/ace/getstream?id=466c09f142ba17ec9714bf53ea81dfd421dd9862
-#EXTINF:-1 group-title="TDT" tvg-id="La 1 HD",LA 1 d16b --> ELCANO
+#EXTINF:-1 group-title="TDT España" tvg-id="La 1 HD",LA 1 d16b --> ELCANO
 http://127.0.0.1:6878/ace/getstream?id=c731a7380816e72f3230239c046988b5d1cbd16b
-#EXTINF:-1 group-title="TDT" tvg-id="La 1 HD",LA 1 FHD 40ba --> NEW ERA
+#EXTINF:-1 group-title="TDT España" tvg-id="La 1 HD",LA 1 FHD 40ba --> NEW ERA
 http://127.0.0.1:6878/ace/getstream?id=7597d4feb3195079ffa606cf23a183d626ee40ba
-#EXTINF:-1 group-title="TDT" tvg-id="La 1 HD",La 1 TVE 4K *
+#EXTINF:-1 group-title="TDT España" tvg-id="La 1 HD",La 1 TVE 4K *
 acestream://6d15bdb42e2d96c0132f6ddbe0b2dcb5cd3bce2f
-#EXTINF:-1 group-title="TDT" tvg-id="La 1 HD",La 1 TVE 4K **
+#EXTINF:-1 group-title="TDT España" tvg-id="La 1 HD",La 1 TVE 4K **
 acestream://3877ba319a327f4bba3729b137952797bf8f1968
-#EXTINF:-1 group-title="TDT" tvg-id="La 2",LA 2 65aa --> ELCANO
+#EXTINF:-1 group-title="TDT España" tvg-id="La 2",LA 2 65aa --> ELCANO
 http://127.0.0.1:6878/ace/getstream?id=187821a2527a92efdc872182012c208091b165aa
-#EXTINF:-1 group-title="TDT" tvg-id="La 2",LA 2 b4ef --> ELCANO
+#EXTINF:-1 group-title="TDT España" tvg-id="La 2",LA 2 b4ef --> ELCANO
 http://127.0.0.1:6878/ace/getstream?id=b3b7ff2fe58e71e686a80ad65432632baeebb4ef
-#EXTINF:-1 group-title="TDT" tvg-id="La 2",LA 2 FHD c2ed --> NEW ERA
+#EXTINF:-1 group-title="TDT España" tvg-id="La 2",LA 2 FHD c2ed --> NEW ERA
 http://127.0.0.1:6878/ace/getstream?id=9934906503661142f97a044ae1509a294057c2ed
-#EXTINF:-1 group-title="TDT" tvg-id="La 2",La 2 TVE 1080p *
+#EXTINF:-1 group-title="TDT España" tvg-id="La 2",La 2 TVE 1080p *
 acestream://78f2a27940d5ddec00fc3340b1d36940e5e804a5
-#EXTINF:-1 group-title="TDT" tvg-id="La 2",La 2 TVE 1080p **
+#EXTINF:-1 group-title="TDT España" tvg-id="La 2",La 2 TVE 1080p **
 acestream://6e9f17dc541bbd6b3038c653dd2ff842e276b743
-#EXTINF:-1 group-title="TDT" tvg-id="La Sexta HD",LA SEXTA FHD 457f --> NEW ERA
+#EXTINF:-1 group-title="TDT España" tvg-id="La Sexta HD",LA SEXTA FHD 457f --> NEW ERA
 http://127.0.0.1:6878/ace/getstream?id=44828a7580cd99fcb36245c327889c47f34b457f
-#EXTINF:-1 group-title="TDT" tvg-id="Telecinco HD",Telecinco 1080p **
+#EXTINF:-1 group-title="TDT España" tvg-id="Telecinco HD",Telecinco 1080p **
 acestream://3caa2e1ed26d57831090f15dfa00f4e8f348684e
-#EXTINF:-1 group-title="TDT" tvg-id="Telecinco HD",TELECINCO 3bfb --> ELCANO
+#EXTINF:-1 group-title="TDT España" tvg-id="Telecinco HD",TELECINCO 3bfb --> ELCANO
 http://127.0.0.1:6878/ace/getstream?id=31dbf714ad40d93778c5b81790f6cb3a14b53bfb
 #EXTINF:-1 group-title="Tenis" tvg-id="AV45",AV 45 - TENNIS - VIENNE TOURNAMENT - FINAL [01/11/2026 - 14:00 CET]
 http://127.0.0.1:6878/ace/getstream?id=8cd8fd69c6755ec452e9e74b33a0d1a653452191
@@ -1454,17 +1475,17 @@ acestream://38ec4a883d24ea161f7e136bc62dc9d59acca5a6
 acestream://07bc5b5f98588fe910d7766ae78e9edd9eac25b8
 #EXTINF:-1 group-title="Fútbol" tvg-id="Primera Federación",RFEF TV 1080p **
 acestream://94bb29a2888dbbe831cd33de8e02bc1e90238eb5
-#EXTINF:-1 group-title="TDT",CUATRO 1080p **
+#EXTINF:-1 group-title="TDT España",CUATRO 1080p **
 acestream://3bb2619ca89d24d9cdcd112e658b6be7c12c08a3
-#EXTINF:-1 group-title="TDT" tvg-id="La 1 HD",La 1 TVE 1080p **
+#EXTINF:-1 group-title="TDT España" tvg-id="La 1 HD",La 1 TVE 1080p **
 acestream://11899008980703b2e5aa03099fcdc7d3e52922e1
-#EXTINF:-1 group-title="TDT" tvg-id="La 1 HD",La 1 TVE 4K **
+#EXTINF:-1 group-title="TDT España" tvg-id="La 1 HD",La 1 TVE 4K **
 acestream://f07412d655bc38dc059093129f3a2415980223a5
-#EXTINF:-1 group-title="TDT" tvg-id="La 2",La 2 TVE 1080p *
+#EXTINF:-1 group-title="TDT España" tvg-id="La 2",La 2 TVE 1080p *
 acestream://d2452baf2498b426db78d6a1f251ea58e487bf03
-#EXTINF:-1 group-title="TDT" tvg-id="La 2",La 2 TVE 1080p **
+#EXTINF:-1 group-title="TDT España" tvg-id="La 2",La 2 TVE 1080p **
 acestream://8842ab85c680818aa1884e88c0410ba3ff515071
-#EXTINF:-1 group-title="TDT" tvg-id="Telecinco HD",Telecinco 1080p **
+#EXTINF:-1 group-title="TDT España" tvg-id="Telecinco HD",Telecinco 1080p **
 acestream://764f00786da07099d9f8ed03300d7634cb6fe079
 #EXTINF:-1 group-title="COMBATE",Azteca 7 720p **
 acestream://cefafcda09f6d263b0228cd6f830a4f8afe46233

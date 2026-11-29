@@ -77,6 +77,7 @@ La app no aloja contenido. Los catálogos, metadatos y proveedores vienen de los
 
 ### TV
 - **Canales** con señales AceStream y filtros por categoría.
+- **TDT España**: La 1, La 2, 24h, Teledeporte, Clan, TRECE, El Toro TV, BOM Cine y Squirrel en directo.
 - **Guía EPG** con programación anterior, actual y siguiente.
 - Acceso directo desde el apartado TV del menú flotante.
 

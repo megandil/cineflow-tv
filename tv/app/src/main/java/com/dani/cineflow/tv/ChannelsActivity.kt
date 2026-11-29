@@ -290,7 +290,11 @@ class ChannelsActivity : AppCompatActivity() {
         chips.clear()
         for (g in groups) {
             val chip = TextView(this).apply {
-                text = if (g == "Todos") "Todos" else g.split(" ").joinToString(" ") { it.lowercase(Locale.getDefault()).replaceFirstChar { c -> c.titlecase(Locale.getDefault()) } }
+                text = when (g) {
+                    "Todos" -> "Todos"
+                    "TDT España" -> "TDT España"
+                    else -> g.split(" ").joinToString(" ") { it.lowercase(Locale.getDefault()).replaceFirstChar { c -> c.titlecase(Locale.getDefault()) } }
+                }
                 setTextColor(MUTED)
                 textSize = 13f
                 typeface = Typeface.create("sans-serif-medium", Typeface.NORMAL)
@@ -713,7 +717,7 @@ class ChannelsActivity : AppCompatActivity() {
         override fun onBindViewHolder(holder: Holder, position: Int) {
             val channel = items[position]
             holder.name.text = channel.name.replace("-->", "·")
-            holder.tag.text = channel.group.split(" ").joinToString(" ") {
+            holder.tag.text = if (channel.group == "TDT España") "TDT España" else channel.group.split(" ").joinToString(" ") {
                 it.lowercase(Locale.getDefault()).replaceFirstChar { c -> c.titlecase(Locale.getDefault()) }
             }
             val guide = programs[channel.epgId]?.let { teamsFromTitle(it) }
@@ -736,7 +740,7 @@ class ChannelsActivity : AppCompatActivity() {
         private val MUTED = Color.rgb(163, 163, 170)
         private val ACCENT = Color.rgb(245, 245, 247)
         private val PROGRAM = Color.rgb(167, 218, 184)
-        private val CATEGORY_PRIORITY = listOf("La Liga", "Liga de Campeones", "Fútbol")
+        private val CATEGORY_PRIORITY = listOf("TDT España", "La Liga", "Liga de Campeones", "Fútbol")
         private const val EPG_URL = "https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/guiatv.xml.gz"
         private const val EPG_MAX_AGE_MS = 6 * 60 * 60 * 1000L
         private const val EPG_SCHEDULE_TTL_MS = 2 * 60 * 60 * 1000L

@@ -50,6 +50,7 @@ class PlayerActivity : AppCompatActivity() {
     private lateinit var titleBar: View
     private lateinit var clock: TextView
     private var showClock = true
+    private var isLive = false
     private lateinit var seekFlash: TextView
     private var player: ExoPlayer? = null
     private val handler = Handler(Looper.getMainLooper())
@@ -239,6 +240,7 @@ class PlayerActivity : AppCompatActivity() {
         stream.optJSONObject("subtitleStyle")?.let { styleSubtitles(it) }
 
         val url = stream.optString("url")
+        isLive = stream.optBoolean("live", false) || url.contains(".m3u8", ignoreCase = true) || url.contains("/ace/getstream") || url.startsWith("acestream://")
         if (url.isEmpty()) {
             finishWith(error = "no stream address")
             return
@@ -266,8 +268,10 @@ class PlayerActivity : AppCompatActivity() {
             .setEnableDecoderFallback(true)
             .setExtensionRendererMode(DefaultRenderersFactory.EXTENSION_RENDERER_MODE_ON)
 
+        val mediaSourceFactory = DefaultMediaSourceFactory(dataSource)
+            .setLoadErrorHandlingPolicy(androidx.media3.exoplayer.upstream.DefaultLoadErrorHandlingPolicy(6))
         val exo = ExoPlayer.Builder(this, renderers)
-            .setMediaSourceFactory(DefaultMediaSourceFactory(dataSource))
+            .setMediaSourceFactory(mediaSourceFactory)
             .setAudioAttributes(AudioAttributes.Builder().setUsage(C.USAGE_MEDIA).setContentType(C.AUDIO_CONTENT_TYPE_MOVIE).build(), true)
             .setHandleAudioBecomingNoisy(true)
             .setSeekBackIncrementMs(SEEK_STEP_MS)
@@ -529,6 +533,13 @@ class PlayerActivity : AppCompatActivity() {
             lastProgressAt = now
             bufferingSince = 0L
         }
+        if (isLive) {
+            // A live HLS stream can pause briefly between segments or ad breaks. ExoPlayer
+            // recovers on its own; restarting the Activity here is what caused constant
+            // "Reconectando" banners. Keep the player attached and only let real errors retry.
+            bufferingSince = 0L
+            return
+        }
         if (exo.playbackState == Player.STATE_BUFFERING) {
             if (bufferingSince == 0L) bufferingSince = now
             if (now - bufferingSince > 20_000L) retryOrFinish("el canal dejó de responder")
@@ -548,7 +559,7 @@ class PlayerActivity : AppCompatActivity() {
         }
         val json = try { JSONObject(streamJson ?: "{}") } catch (_: Exception) { return finishWith(error = reason) }
         val url = json.optString("url")
-        val live = url.contains("/ace/getstream") || url.startsWith("acestream://")
+        val live = isLive || url.contains("/ace/getstream") || url.startsWith("acestream://")
         if (!live) {
             json.put("startMs", player?.currentPosition ?: 0L)
         } else {
